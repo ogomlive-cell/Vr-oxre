@@ -1,0 +1,6 @@
+{
+  "name": "SK Vision",
+  "description": "Mixed reality phone experience with live camera passthrough, MediaPipe hand tracking, floating glass screens (YouTube, Spotify, Browser, Markets, PS5 Cast), 3D objects, air drawing, and AR Pop Game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
